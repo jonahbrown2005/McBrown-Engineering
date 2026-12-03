@@ -1,0 +1,53 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+.npmrc
+.pypirc
+.netrc
+.git-credentials
+.aws/
+.ssh/
+.gnupg/
+secrets/
+credentials/
+credentials*.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Installed packages, virtual environments and build output
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+.pytest_cache/
+
+# Local estimates, ZIP/supplier data, recordings and exports
+.cache/
+*.sqlite*
+*.db
+*.db-*
+*.zip
+*.log
+coverage/
+playwright-report/
+test-results/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.codex/
+
